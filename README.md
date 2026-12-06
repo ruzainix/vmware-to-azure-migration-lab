@@ -75,10 +75,10 @@ This repository documents a hands-on, one-day cloud migration lab simulating the
 ![Local Nginx Service Status](screenshots/local-nginx-status.png)
 
 ### 3. Azure VM Deployment Overview
-![Azure VM Overview](screenshots/azure-vm-overview-redacted.png)
+![Azure VM Overview](screenshots/azure-vm-overview.png)
 
 ### 4. Network Security Group (NSG) Inbound Rules
-![NSG Inbound Rules](screenshots/nsg-rules-redacted.png)
+![NSG Inbound Rules](screenshots/nsg-rules.png)
 
 ### 5. Migrated Website Live on Azure
 ![Migrated Website](screenshots/migrated-website.png)
